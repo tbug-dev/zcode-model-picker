@@ -1,0 +1,9 @@
+# 生成物与私有文件
+__pycache__/
+*.pyc
+node_modules/
+
+# TLS 私钥/证书：服务首次运行会自行生成，永远不要提交
+*.pem
+*.key
+*.crt

@@ -1,0 +1,26 @@
+{
+  "name": "zcode-model-picker",
+  "owner": {
+    "name": "tbug-dev",
+    "url": "https://github.com/tbug-dev"
+  },
+  "plugins": [
+    {
+      "name": "model-picker",
+      "source": ".",
+      "version": "1.0.0",
+      "description": "Fetch upstream model lists for a provider, pick with checkboxes, and write them into ZCode in one click.",
+      "displayName": "Model Picker",
+      "displayName_i18n": {
+        "zh-CN": "模型选择器"
+      },
+      "description_i18n": {
+        "en": "Fetch upstream model lists for a provider, pick with checkboxes, and write them into ZCode in one click.",
+        "zh-CN": "为任意已配置供应商拉取上游模型列表，全选/反选/手动勾选后一键写入模型列表。"
+      },
+      "icon": "https://raw.githubusercontent.com/tbug-dev/zcode-model-picker/main/assets/icon-128.png",
+      "category": "utilities",
+      "keywords": ["model", "provider", "models", "picker", "zcode"]
+    }
+  ]
+}

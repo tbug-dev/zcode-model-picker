@@ -1,0 +1,47 @@
+{
+  "name": "model-picker",
+  "version": "1.0.0",
+  "description": "Fetch the upstream model list for any configured provider, pick models with select-all/invert/manual checkboxes, and write them into the provider's model list in one click.",
+  "description_i18n": {
+    "en": "Fetch upstream models for a provider, pick with checkboxes, and write them to the model list in one click.",
+    "zh-CN": "为任意已配置供应商拉取上游模型列表，全选/反选/手动勾选后一键写入模型列表。"
+  },
+  "author": {
+    "name": "local"
+  },
+  "keywords": [
+    "model",
+    "provider",
+    "models",
+    "picker"
+  ],
+  "license": "MIT",
+  "mcpServers": {
+    "model-picker": {
+      "type": "stdio",
+      "command": "python",
+      "args": [
+        "${ZCODE_PLUGIN_ROOT}/server/picker_server.py"
+      ],
+      "env": {
+        "PYTHONUTF8": "1",
+        "PYTHONIOENCODING": "utf-8"
+      }
+    }
+  },
+  "ui": {
+    "surfaces": [
+      {
+        "id": "model-picker-panel",
+        "title": {
+          "en": "Model Picker",
+          "zh-CN": "模型选择器"
+        },
+        "server": "model-picker",
+        "resourceUri": "ui://model-picker/panel.html",
+        "availability": "session"
+      }
+    ]
+  },
+  "icon": "https://raw.githubusercontent.com/tbug-dev/zcode-model-picker/main/assets/icon-128.png"
+}
